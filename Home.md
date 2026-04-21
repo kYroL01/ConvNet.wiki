@@ -14,7 +14,7 @@ Welcome to the ConvNet Wiki! This documentation provides in-depth information ab
 
 ## Quick Links
 
-- For basic usage, see the [README](../README.md)
+- For basic usage, see the [README](https://github.com/kYroL01/ConvNet/blob/master/README.md)
 - For detailed architecture explanation, see [AlexNet Architecture Theory](AlexNet-Architecture-Theory)
 - For optimizing performance, see [Hyperparameter Tuning](Hyperparameter-Tuning)
 
